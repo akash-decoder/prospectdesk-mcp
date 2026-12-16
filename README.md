@@ -2,6 +2,10 @@
 
 A free, local-first prospecting workspace for finding businesses, qualifying leads and planning follow-ups in Codex. A browser interface and a stdio MCP server share one SQLite database. No ProspectDesk subscription, API key or Apollo account is required.
 
+## Try it without a map request
+
+Start with the included examples in [Try it in two minutes](#try-it-in-two-minutes). Use the CSV import and local search path to review records without a live OpenStreetMap query. Live map searches are a separate option and depend on public service availability.
+
 ## Install on Windows and connect Codex
 
 Install Python 3.11+ and Codex CLI. Open PowerShell in the project folder (after extracting the source archive or cloning the repository).
